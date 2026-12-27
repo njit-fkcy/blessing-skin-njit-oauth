@@ -1,0 +1,16 @@
+{
+  "name": "njit-oauth",
+  "version": "1.0.1",
+  "title": "NJIT 统一身份 OAuth 登录",
+  "description": "使用方块次元社团统一身份 OAuth 2.0 登录 Blessing Skin 皮肤站",
+  "author": "NJIT MCL",
+  "namespace": "NjitOauth",
+  "require": {
+    "blessing-skin-server": "^6.0.0"
+  },
+  "enchants": {
+    "providers": [
+      "Providers\\Oauth"
+    ]
+  }
+}
